@@ -1,0 +1,200 @@
+.mynav{
+    background-color: blue;
+}
+.navbar img{
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+}
+.mynav ul li:hover{
+    border-bottom: 1px solid white;
+}
+.myhero img{
+    width: 100%;
+    height: 600px;
+}
+.about h1{
+    color: blue;
+    text-align: center;
+    padding-top: 20px;
+}
+.about{
+    width: 100%;
+    height: auto;
+    padding-bottom: 20px;
+    background-color: none;
+}
+.about ul{
+    list-style: none;
+}
+.mybtn{
+    background-color: blue;
+    border: 1px solid blue;
+    border-radius: 20px;
+    padding: 5px 10px;
+    color: white;
+    margin-top: 26px;
+}
+.mybtn:hover{
+     background-color: gainsboro;
+     color: blue;
+     border: 1px solid blue;
+}
+.services{
+    width: 100%;
+    height: auto;
+    background-color:none;
+}
+.mygig{
+    width: 100%;
+    height: auto;
+    background-color: whitesmoke;
+    padding-bottom: 20px;
+}
+.mygig h1{
+    text-align: center;
+    padding-top: 10px;
+    color: blue;
+}
+.myp{
+    text-align: center;
+}
+.mybox{
+    width: 100%;
+    height: auto;
+    background-color: white;
+    margin-top: 30px;
+    padding-top: 20px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+    cursor: pointer;
+    padding-bottom: 10px;
+}
+.mybox:hover{
+    width: 100%;
+    height: auto;
+    background-color: blue;
+    margin-top: 30px;
+    padding-top: 20px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+    color: whitesmoke;
+    cursor: pointer;
+    padding-bottom: 10px;
+
+}
+.mymy img{
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    margin-left: 10px;
+}
+.mymy h5{
+    padding: 10px;
+}
+.ppp{
+    margin-left: 10px;
+}
+.mrp h1{
+    color: blue;
+    text-align: center;
+}
+.myproducts img{
+    height: 200px;
+}
+.top a{
+    border-radius: 50px;
+}
+.top a:hover{
+    background-color: white;
+    color: blue;
+    border: 1px solid blue;
+    cursor: pointer;
+    transform: scaleY(1.1);
+    transform: 0.5s;
+    border-radius: 50px;
+}
+.myport h1{
+    text-align: center;
+    color: blue;
+}
+.mypic{
+    width: 100%;
+    height: 300px;
+    background-color: none;
+    background-image: url(images/flight.png4.jpeg);
+    background-repeat: no-repeat;
+    position: relative;
+    background-size: cover;
+    background-position: cover;
+    float: left;
+    margin: 10px 0;
+}
+.mypic:hover{
+    width: 100%;
+    height: 300px;
+    background-color: none;
+    background-image: url(images/flight.png4.jpeg);
+    background-repeat: no-repeat;
+    position: relative;
+    background-size: cover;
+    background-position: cover;
+    float: left;
+    animation: boy 1s linear forwards;
+}
+@keyframes boy {
+    from{background-size: 600px;}
+    to{background-size: 700px;}
+}
+.myport p{
+    text-align: center;
+}
+.box{
+    width: 100%;
+    height: 90px;
+    float: left;
+    background-color: blue;
+    position: absolute;
+    bottom: 0;
+    opacity: 0.8;
+    display: none;
+    padding-bottom: 30px;
+}
+.box p{
+    color: white;
+    padding-top: 10px;
+}
+.mypic:hover .box{
+    display: block;
+}
+.box a{
+    border: 1px solid white;
+    text-decoration: none;
+    border-radius: 3px;
+    color: white;
+    padding: 3px 20px;
+    float: right;
+    margin-right: 30px;
+}
+.map .may{
+    float: left;
+}
+.message .may{
+    float: right;
+}
+.map .may, 
+.message .may{
+    width: 100%;
+    border-top: 3px solid blue;
+    border-bottom: 3px solid blue;
+    padding: 20px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+}
+.may h4{
+    color: blue;
+}
+.mappper{
+    height: 250px;
+}
+.head{
+    text-align: center;
+    color: blue;
+}
